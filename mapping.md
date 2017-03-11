@@ -1,6 +1,7 @@
 # Data model mapping between Neo and NIX
 
-**This document is a bit outdated. It still revers to the old RecordingChannelGroup. Other than that, however, the general mapping of objects and attributes is still accurate.**
+*This document is a bit outdated. It still refers to the old RecordingChannelGroup.
+Other than that, the general mapping of objects and attributes is still accurate.*
 
 ## neo.Block
 
