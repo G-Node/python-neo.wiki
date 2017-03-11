@@ -13,8 +13,8 @@ Maps directly to `nix.Block`.
     | Block.name(string)            | Block.name(string)                   |
     | Block.description(string)     | Block.definition(string)             |
     | Block.rec\_datetime(datetime)  | Block.created\_at(int)                |
-    | Block.file\_datetime(datetime) | Block.metadata(**Section**) [[1]](#notes) |
-    | Block.file\_origin(string)     | Block.metadata(**Section**) [[1]](#notes) |
+    | Block.file\_datetime(datetime) | Block.metadata(**Section**) [ [1] ](#notes) |
+    | Block.file\_origin(string)     | Block.metadata(**Section**) [ [1] ](#notes) |
 
   - Objects
     - neo.Block.segments(**Segment**[]):  
@@ -35,8 +35,8 @@ Maps directly to `nix.Group`.
     | Segment.name(string)             | Group.name(string)                   |
     | Segment.description(string)      | Group.definition(string)             |
     | Segment.rec\_datetime(datetime)  | Group.created\_at(int)              |
-    | Segment.file\_datetime(datetime) | Group.metadata(**Section**) [[1]](#notes) |
-    | Segment.file\_origin(string)     | Group.metadata(**Section**) [[1]](#notes) |
+    | Segment.file\_datetime(datetime) | Group.metadata(**Section**) [ [1] ](#notes) |
+    | Segment.file\_origin(string)     | Group.metadata(**Section**) [ [1] ](#notes) |
 
   - Objects
     - Segment.analogsignals(**AnalogSignal**[]) & Segment.irregularlysampledsignals(**IrregularlySampledSignal**[]):  
@@ -175,9 +175,9 @@ Maps to a `nix.MultiTag` with `type = neo.spiketrain`.
     |-------------------------------|--------------------------------------|
     | SpikeTrain.name(string)                | MultiTag.name(string)                   |
     | SpikeTrain.description(string)         | MultiTag.definition(string)             |
-    | SpikeTrain.t_start(Quantity scalar)    | MultiTag.metadata(**Section**) [[1]](#notes) |
-    | SpikeTrain.t_stop(Quantity scalar)     | MultiTag.metadata(**Section**) [[1]](#notes) |
-    | SpikeTrain.left_sweep(Quantity scalar) | MultiTag.metadata(**Section**) [[1]](#notes) |
+    | SpikeTrain.t_start(Quantity scalar)    | MultiTag.metadata(**Section**) [ [1] ](#notes) |
+    | SpikeTrain.t_stop(Quantity scalar)     | MultiTag.metadata(**Section**) [ [1] ](#notes) |
+    | SpikeTrain.left_sweep(Quantity scalar) | MultiTag.metadata(**Section**) [ [1] ](#notes) |
 
   - Objects
     - SpikeTrain.times(Quantity 1D):  
