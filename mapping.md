@@ -221,5 +221,3 @@ Maps to a `nix.Source` with `type = neo.unit`.
   In the case of metadata for blocks, the sections are created at the root of the file.
   This creates a metadata tree that mirrors the data structure.
   The `Section.name` should match the corresponding NIX object `name`.
-  2. The role of `channel_indexes` in `neo.RecordingChannelGroup` is still unclear.
-  The mapping is still not complete and is therefore subject to change.
