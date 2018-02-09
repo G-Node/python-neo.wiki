@@ -55,7 +55,7 @@ To work around this, the following naming scheme is implemented during writing:
 
 During step 1., if the Neo object already has a `nix_name` annotation, that name is used instead of generating a new one.
 
-See the [Naming Example](namingexample) for an example of this behaviour.
+See the [Naming Example](Naming-Example) for an example of this behaviour.
 
 ## Rewriting existing objects
 
@@ -63,7 +63,7 @@ When a Block is written to a file, the NixIO checks whether the `neo.Block` has 
 If it does and it matches the name of a `nix.Block` already in the file, the entire Block is deleted and rewritten.
 If no conflict exists, the Block is written alongside existing ones.
 
-See the [Naming Example](namingexample) for an example of this behaviour.
+See the [Naming Example](Naming-Example) for an example of this behaviour.
 
 ## Object mapping details
 
