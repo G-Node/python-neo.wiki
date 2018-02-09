@@ -1,6 +1,6 @@
 # NixIO Object Naming Example
 
-The following example illustrates how [object naming](mapping.md#objectnames) and [object overwriting](mapping.md#rewritingexistingobjects) is handled when reading and writing using the NixIO.
+The following example illustrates how [object naming](mapping#objectnames) and [object overwriting](mapping#rewritingexistingobjects) is handled when reading and writing using the NixIO.
 
 Create a new Block with a Neo name and write it.
 ```python
